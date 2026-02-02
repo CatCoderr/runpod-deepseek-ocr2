@@ -1,0 +1,16 @@
+node_modules
+.idea
+dist
+/dist
+.venv/
+.env*
+notes.md
+.werf_secret_key
+prod.http
+
+migrate.sh
+.DS_Store
+
+__pycache__/
+
+test.*
